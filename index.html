@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>校園營養午餐展覽 NPC｜飯糰小農</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Import Map for Three.js -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- 3D 舞台容器 -->
+  <div id="canvas-container"></div>
+
+  <!-- 頂部狀態標籤 -->
+  <header class="top-bar">
+    <div class="badge" id="zone-badge">載入中...</div>
+    <button id="toggle-ui-btn" class="icon-btn" title="收合/展開對話框">💬 隱藏對話</button>
+  </header>
+
+  <!-- 互動對話框 UI -->
+  <main class="dialogue-wrapper" id="dialogue-wrapper">
+    <div class="npc-header">
+      <span class="npc-name">🌾 飯糰小農</span>
+      <span class="npc-role" id="npc-role-tag">展覽嚮導</span>
+    </div>
+
+    <!-- 對話文字顯示區 -->
+    <div class="dialogue-content" id="dialogue-text"></div>
+
+    <!-- 分頁控制（適用於多頁長文） -->
+    <div class="pagination-controls" id="pagination-controls" style="display: none;">
+      <button id="prev-page-btn" class="nav-btn">◀ 上一頁</button>
+      <span id="page-indicator">1 / 2</span>
+      <button id="next-page-btn" class="nav-btn">下一頁 ▶</button>
+    </div>
+
+    <!-- 功能選單按鈕區（主題展區專用） -->
+    <div class="action-menu" id="action-menu"></div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
