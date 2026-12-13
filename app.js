@@ -255,7 +255,7 @@ scene.add(npcRoot);
 // 嘗試載入 Blender 匯出的 riceball.glb 模型；若尚未放入則自動生成可愛的程式版 3D 飯糰小農
 const loader = new GLTFLoader();
 loader.load(
-  './models/riceball.glb',
+  './riceball.glb',
   (gltf) => {
     const model = gltf.scene;
     // 自動置中並縮放到合適展示大小
